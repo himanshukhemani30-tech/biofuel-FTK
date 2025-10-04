@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/biofuel/biofuel-FTK/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}
